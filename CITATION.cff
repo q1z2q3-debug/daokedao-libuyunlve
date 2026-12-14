@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "引用本编请用下列条目。"
+title: "润泽说 道可道之禮部韻略"
+version: "0.1.1"
+authors:
+  - family-names: "润泽"
+    given-names: "乔"
+type: book
+repository-code: "https://github.com/q1z2q3-debug/daokedao-libuyunlve"
+url: "https://q1z2q3-debug.github.io/daokedao-libuyunlve/"
+license: "CC-BY-NC-SA-4.0"
+date-released: "2026-12-14"
+keywords:
+  - 禮部韻略
+  - 官韻
+  - 平水韻
+  - 韻書
+  - 道可道
